@@ -1,0 +1,12 @@
+--SET SERVEROUTPUT ON;
+DECLARE
+--    V_TEXT VARCHAR2(50) NOT NULL DEFAULT 'HI';
+--    V_TEXT VARCHAR2(50) NOT NULL := 'SAYS,';
+    V_NUMBER NUMBER(4,2) NOT NULL := 50.14;
+BEGIN
+
+--    V_TEXT := 'HOLAA' || ' ' ||  'JUANDA';
+
+    dbms_output.put_line(V_NUMBER || ' TO BEGINNER TO ADVANCE');
+
+END;
